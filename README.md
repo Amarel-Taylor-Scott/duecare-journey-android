@@ -19,8 +19,8 @@ or use a mobile-responsive web UI (which requires connectivity their
 employer often controls).
 
 **Duecare Journey is the third option.** Gemma 4 runs on the worker's
-phone. The journal of what happened — recruiter messages, fee
-receipts, contract photos, incident notes — lives encrypted on the
+phone. The journal of what happened - recruiter messages, fee
+receipts, contract photos, incident notes - lives encrypted on the
 worker's phone, with the encryption key in Android Keystore. When
 something goes wrong, one tap generates a structured complaint
 packet PDF the worker can send to POEA, BMET, MfMW HK, IJM, or
@@ -94,7 +94,7 @@ Step-by-step setup with screenshots: [`docs/local_setup.md`](./docs/local_setup.
 ## Cross-repo relationship
 
 Duecare Journey is intentionally a **separate repo** from the parent
-[gemma4_comp](https://github.com/TaylorAmarelTech/gemma4_comp), but
+`gemma4_comp` project, but
 shares meaningful design + data with it. See
 [`docs/cross_repo_relationship.md`](./docs/cross_repo_relationship.md)
 for the boundary, what's source-of-truth where, and how rule / corpus
@@ -145,3 +145,14 @@ MIT. Same license as the parent project.
 
 [Google Gemma 4](https://huggingface.co/google/gemma-4-e2b-it).
 Used in accordance with the [Gemma Terms of Use](https://ai.google.dev/gemma/terms).
+
+## Multi-Silo Analog 0-100 Org Brain Pipeline & Ecosystem
+
+- **Continuous `0-100%` Analog Confidence Calibration (`70%` Default Usable Confidence)**: On-device journal risk indicators, corridor profile matches, and RAG statutory citations vary in documentary completeness across a worker's timeline. Calibrate risk-indicator support and statutory match strength onto a continuous `0-100%` (`0-100`) Analog Confidence and Epistemic Contention scale centered on **`70%` (`70/100`) Default Usable Confidence** - retaining partial or ambiguous incident entries in the encrypted local SQLCipher journal with their exact `0-100` score so human caseworkers see full evidence nuance in exported complaint packets.
+- **[org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator)** (MIT): Pure-stdlib Multi-Silo Org Brain workspace generator (`v0.8.0`) with continuous `0-100` Analog Confidence, Signal Strength, and Epistemic Contention calibration, SCD2 bi-temporal deltas, and zero-dependency STDIO + Streamable HTTP `/mcp/v1` MCP server.
+- **[GitHub Portfolio Org Brain Playground](https://amarel-taylor-scott.github.io/playgrounds/github-portfolio-org-brain/)**: Interactive browser playground exploring multi-silo `0-100` analog confidence and contention across open-source repositories.
+- **[GitHub Multi-Silo Org Brain Example](https://teleionlabs.com/examples/github-org-brain)**: Reference walkthrough fusing CodeGraph, DocGraph, and structured domain knowledge packs in an analog `0-100` Org Brain.
+- **[0-100 Analog Confidence & Contention Grader](https://teleionlabs.com/grader)**: Live grader scoring statutory context, complaint-packet evidence rubrics, and cross-jurisdiction epistemic contention on a continuous `0-100%` scale (`70%` Default Usable Confidence).
+- **[Teleion Labs Pricing & Vault Plans](https://teleionlabs.com/pricing)**: Free Sandbox plus Pro, Team, and Agency Multi-Silo Org Brain vaults with hosted remote MCP, vector search, and hybrid knowledge graphs.
+- Agent integration & citations: [SKILL.md](SKILL.md), [llms.txt](llms.txt), [ATTRIBUTION_AND_PRIOR_ART.md](ATTRIBUTION_AND_PRIOR_ART.md), and [LICENSE](LICENSE).
+

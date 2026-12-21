@@ -1,0 +1,20 @@
+# duecare-journey-android
+
+> Offline-first Kotlin and Jetpack Compose Android companion running Google Gemma 4 E2B on-device via LiteRT, pairing an Android Keystore + SQLCipher encrypted Room incident journal with deterministic corridor RAG/GREP harnesses and one-tap PDF complaint-packet export (`70%` Default Usable Confidence).
+
+## Core Files
+
+- [README.md](README.md): Four-layer architecture (`inference`, `journal`, `advice`, `export`), CI APK build workflow, and `adb` sideload instructions.
+- [SKILL.md](SKILL.md): Agent skill guide with Gradle/manifest verification commands and `70%` Default Usable Confidence analog calibration.
+- [ATTRIBUTION_AND_PRIOR_ART.md](ATTRIBUTION_AND_PRIOR_ART.md): Gemma 4 / LiteRT model terms, SQLCipher encryption, and ILO indicator taxonomy attribution.
+- [LICENSE](LICENSE): MIT license for application source code.
+- [docs/architecture.md](docs/architecture.md): Detailed 4-layer Android architecture breakdown.
+- [docs/cross_repo_relationship.md](docs/cross_repo_relationship.md): Source-of-truth boundary between `gemma4_comp`, `duecare-ai.com`, and `duecare-journey-android`.
+
+## Multi-Silo Analog 0-100 Org Brain Pipeline & Ecosystem
+
+- [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator): MIT pure-stdlib Multi-Silo Org Brain workspace generator (`v0.8.0`), `0-100` analog confidence/contention engine, and MCP server.
+- [GitHub Portfolio Org Brain Playground](https://amarel-taylor-scott.github.io/playgrounds/github-portfolio-org-brain/): Interactive browser playground for multi-silo `0-100` analog confidence.
+- [GitHub Multi-Silo Org Brain Example](https://teleionlabs.com/examples/github-org-brain): Walkthrough of multi-silo CodeGraph, DocGraph, and domain knowledge-pack calibration.
+- [0-100 Analog Confidence & Contention Grader](https://teleionlabs.com/grader): Live `0-100%` analog confidence and epistemic contention grader (`70%` Default Usable Confidence).
+- [Teleion Labs Pricing & Vault Plans](https://teleionlabs.com/pricing): Free Sandbox plus Pro, Team, and Agency Multi-Silo Org Brain vaults.
